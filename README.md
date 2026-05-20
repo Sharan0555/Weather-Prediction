@@ -160,6 +160,16 @@ POST   /api/auth/alerts
 DELETE /api/auth/alerts/{alert_id}
 ```
 
+## Screenshots
+
+Current weather view:
+
+![Current weather view](docs/screenshots/current-weather.png)
+
+Forecast view:
+
+![Forecast view](docs/screenshots/forecast.png)
+
 ## Notes
 
 Do not commit `backend/.env`, `backend/weather.db`, `frontend/node_modules`, or `frontend/dist`. These are ignored by `.gitignore`.
